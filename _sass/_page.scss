@@ -53,6 +53,15 @@
   h2 {
     padding-bottom: 0.5em;
     border-bottom: 1px solid $border-color;
+    /* new block formatting context: the heading (and its underline) stops where a floated image begins */
+    overflow: hidden;
+  }
+
+  /* hide images marked .hide-on-mobile on narrow (phone) screens */
+  @media (max-width: #{$small - 1px}) {
+    .hide-on-mobile {
+      display: none;
+    }
   }
 
   p, li, dl {
